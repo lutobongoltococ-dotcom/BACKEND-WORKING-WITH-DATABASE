@@ -1,0 +1,4 @@
+- [x] Create data/clients.json with sample client data
+- [x] Create client_records.php page with table to display clients
+- [x] Update sidebar links in dashboard.php and loans_list.php to point to client_records.php
+- [x] Add functionality to add/edit/delete clients if needed

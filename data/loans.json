@@ -1,0 +1,16 @@
+[
+    {
+        "id": "L20260001",
+        "client_name": "Luigie Bongolto",
+        "client_email": "bongoltoluigie03@gmail.com",
+        "client_phone": "09098458297",
+        "loan_amount": 10000,
+        "loan_type": "Personal Loan",
+        "loan_term": 3,
+        "interest_rate": 10,
+        "monthly_payment": 3389.04,
+        "status": "Approved",
+        "application_date": "2026-02-12",
+        "created_at": "2026-02-12 04:54:20"
+    }
+]
